@@ -168,7 +168,7 @@ namespace Urhajos_jatek
 
                     int gyorsKozMs = difficulty;
                     const int lassuKozMs = 9;
-                    const int veg = 160;
+                    const int veg = 40;
                     int count = 0;
                     while (nemjatekvege)
                     {
@@ -274,7 +274,7 @@ namespace Urhajos_jatek
                         }
                         if (most - vegso >= veg)
                         {
-                            if (count == 3)
+                            if (count == 9)
                             {
                                 palya[palya.GetLength(0) - 1, lane] = "^";
                                 count = 0;
